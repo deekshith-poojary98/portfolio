@@ -1,0 +1,33 @@
+# Python virtual environment
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.pyo
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Node (if ever used)
+node_modules/
+
+# Build / dist
+dist/
+build/
+
+# Logs
+*.log
+
+# Environment variables
+.env
+.env.local
